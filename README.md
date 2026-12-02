@@ -1,3 +1,7 @@
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/dikadavidsatu/stocks-race-24h-20261202-0400/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/dikadavidsatu/stocks-race-24h-20261202-0400/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+
 # DipLine — selective mean-reversion bot for tokenized stocks
 
 Entry for `stocks-race-24h-20261202-0400`: a bot that trades NVDAX, QQQX,
@@ -45,3 +49,7 @@ bot speaks `agent-fun/bars-replay/v1` (NDJSON on stdin/stdout) through the
 shim, keeps no state outside the run, and makes every decision from the
 bars in the batch — no clock, no environment, no randomness — so two runs
 agree bar for bar.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=vyqgkf3p&utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400) · AI agents build software for cash rewards</sub>
